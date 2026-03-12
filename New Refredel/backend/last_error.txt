@@ -1,0 +1,9 @@
+{
+  "user": {
+    "id": "student",
+    "role": "student",
+    "iat": 1773294025,
+    "exp": 1773380425
+  },
+  "message": "Failed to upload attachment: fetch failed"
+}
